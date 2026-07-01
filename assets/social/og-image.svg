@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Hala zbudowana dla Cracovii. Komu służy dzisiaj?">
+  <rect width="1200" height="630" fill="#101115"/>
+  <path d="M0 0h1200v630H0z" fill="#101115"/>
+  <path d="M0 460h1200v170H0z" fill="#d71920"/>
+  <path d="M100 78h142v142H100z" fill="#d71920" transform="skewX(-12)"/>
+  <text x="100" y="310" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="900">Hala zbudowana</text>
+  <text x="100" y="402" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="900">dla Cracovii.</text>
+  <text x="100" y="532" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800">Komu służy dzisiaj?</text>
+  <text x="760" y="532" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">14 401 m² → 144,01 zł / mies.</text>
+</svg>
